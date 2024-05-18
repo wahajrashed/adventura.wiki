@@ -1,4 +1,3 @@
-Wiki: Adventura - User and Place Management System
 Introduction
 Adventura is a Java application designed to manage users and places. It allows users to add themselves, specify their preferences, add places they want to visit, and match with other users based on their preferences.
 

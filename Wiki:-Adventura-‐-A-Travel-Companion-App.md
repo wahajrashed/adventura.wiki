@@ -1,13 +1,17 @@
 **Introduction**
+
 Adventura is a Java application designed to manage users and places. It allows users to add themselves, specify their preferences, add places they want to visit, and match with other users based on their preferences.
 
 **Table of Contents**
+
 **Getting Started**
+
 **Usage**
 •	Adding Users
 •	Adding Places
 •	Matching Users
 •	Displaying Places
+
 **Classes**
 •	Place
 •	Event
@@ -16,12 +20,14 @@ Adventura is a Java application designed to manage users and places. It allows u
 •	User
 •	Adventura
 •	AdventuraApp
+
 **Getting Started**
 
 To get started with Adventura, follow these steps:
 •	Clone the repository to your local machine.
 •	Open the project in your preferred Java IDE.
 •	Compile and run the AdventuraApp class.
+
 **Usage**
 
 **Adding Users**
@@ -31,6 +37,7 @@ Users can be added to the system by following these steps:
 •	Select the "Add User" option from the menu.
 •	Enter the user's name, age, and preference when prompted.
 The user will be added to the system.
+
 **Adding Places**
 Places can be added to the system as either events or sightseeing locations:
 •	Run the Adventura application.
@@ -40,6 +47,7 @@ Places can be added to the system as either events or sightseeing locations:
 The place will be added to the system.
 
 **Matching Users**
+
 Users can be matched based on their preferences:
 •	Run the Adventura application.
 •	Select the "Match Users" option from the menu.
@@ -50,6 +58,7 @@ All places stored in the system can be displayed:
 •	Run the Adventura application.
 •	Select the "Display All Places" option from the menu.
 The application will list all available places along with their details.
+
 **Classes**
 
 **Place**
@@ -64,10 +73,13 @@ The application will list all available places along with their details.
 **MatchService**
 •	Interface for matching users based on preferences.
 **User**
+
 •	Represents a user with attributes like name, age, and preference.
 **Adventura**
+
 •	Manages users and places within the application.
 •	Provides methods for adding users and places, matching users, and displaying places.
+
 **AdventuraApp**
 
 •	Main class for running the application.
